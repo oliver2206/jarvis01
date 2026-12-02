@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Personal AI command assistant for tasks, notes, timers, voice interaction, and live web research.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
